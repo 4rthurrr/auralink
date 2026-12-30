@@ -58,11 +58,11 @@ function App() {
   });
   const MAX_DATA_POINTS = 20;
 
-  // MQTT connection configuration
+  // MQTT connection configuration (loaded from environment variables)
   const mqttConfig = {
-    broker: 'wss://fbfd5b7accc64488838c63d9a691a801.s1.eu.hivemq.cloud:8884/mqtt',
-    username: 'Shanuka',
-    password: 'Sha@1234',
+    broker: process.env.REACT_APP_MQTT_BROKER || '',
+    username: process.env.REACT_APP_MQTT_USERNAME || '',
+    password: process.env.REACT_APP_MQTT_PASSWORD || '',
     subscribeTopics: [
       'esp32/sensors/temperature',
       'esp32/sensors/humidity', 

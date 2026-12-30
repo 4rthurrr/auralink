@@ -13,9 +13,13 @@ A real-time IoT dashboard built with React.js that connects to HiveMQ Cloud brok
 
 ## MQTT Configuration
 
-- **Broker**: `wss://5b4d2de50e5b4e87a4fa4a541b154044.s1.eu.hivemq.cloud:8884/mqtt`
-- **Username**: `Shanuka`
-- **Password**: `Sha@1234`
+Configure your HiveMQ Cloud broker credentials via a local `.env` file (see `.env.example`):
+
+```env
+REACT_APP_MQTT_BROKER=wss://<your-cluster-id>.s1.eu.hivemq.cloud:8884/mqtt
+REACT_APP_MQTT_USERNAME=<your-username>
+REACT_APP_MQTT_PASSWORD=<your-password>
+```
 
 ### Subscribed Topics
 - `esp32/sensors/temperature` - Temperature readings
